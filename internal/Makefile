@@ -3,7 +3,7 @@ ERROR_PROTO_FILES = $(shell find errorspb -name "*.proto")
 .PHONY: install
 install:
 	go install google.golang.org/protobuf/cmd/protoc-gen-go@latest
-	go install github.com/go-kratos/kratos/cmd/protoc-gen-go-errors/v2@latest
+	go install github.com/go-kratos/kratos/cmd/protoc-gen-go-errors/v3@latest
 	@echo "All protoc plugins installed!"
 
 .PHONY: generate

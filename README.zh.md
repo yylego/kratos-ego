@@ -13,6 +13,14 @@
 
 ---
 
+<!-- TEMPLATE (ZH) BEGIN: LANGUAGE NAVIGATION -->
+
+## 英文文档
+
+[ENGLISH README](README.md)
+
+<!-- TEMPLATE (ZH) END: LANGUAGE NAVIGATION -->
+
 ## 特性
 
 🎯 **Kratos 集成**: 专门为 `*errkratos.Erk` 错误类型定制
@@ -88,7 +96,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/go-kratos/kratos/v2/errors"
+	"github.com/go-kratos/kratos/v3/errors"
 	"github.com/yylego/kratos-ego"
 	"github.com/yylego/kratos-ego/erkgroup"
 	"github.com/yylego/kratos-errors/must/erkmust"
@@ -161,6 +169,7 @@ func NewTaskBatch[A, R](args []A) *TaskBatch[A, R]
 ```
 
 方法：
+
 - `SetGlide(bool)` - 配置执行模式
 - `SetWaCtx(func(error) *errkratos.Erk)` - 处理上下文错误
 - `EgoRun(ego, func)` - 使用 errgroup 运行批量任务
@@ -174,6 +183,7 @@ type Tasks[A, R] = egobatch.Tasks[A, R, *errkratos.Erk]
 ```
 
 方法：
+
 - `OkTasks()` - 获取成功任务
 - `WaTasks()` - 获取失败任务
 - `Flatten(func)` - 转换结果
@@ -198,15 +208,73 @@ type TaskBatch[A, R] = egobatch.TaskBatch[A, R, *errkratos.Erk]
 ```
 
 这种方式：
+
 - ✅ 减少代码重复
 - ✅ 保持类型安全
 - ✅ 提供 Kratos 友好的 API
 - ✅ 受益于 egobatch 的改进
 
-## 许可证
+<!-- TEMPLATE (ZH) BEGIN: STANDARD PROJECT FOOTER -->
 
-MIT License. 参见 [LICENSE](../LICENSE).
+## 📄 许可证
 
-## 贡献
+MIT 许可证 - 详见 [LICENSE](LICENSE)。
 
-欢迎提交 Issue 和 Pull Request！
+---
+
+## 💬 联系与反馈
+
+非常欢迎贡献代码！报告 BUG、建议功能、贡献代码：
+
+- 🐛 **问题报告？** 在 GitHub 上提交问题并附上重现步骤
+- 💡 **新颖思路？** 创建 issue 讨论
+- 📖 **文档疑惑？** 报告问题，帮助我们完善文档
+- 🚀 **需要功能？** 分享使用场景，帮助理解需求
+- ⚡ **性能瓶颈？** 报告慢操作，协助解决性能问题
+- 🔧 **配置困扰？** 询问复杂设置的相关问题
+- 📢 **关注进展？** 关注仓库以获取新版本和功能
+- 🌟 **成功案例？** 分享这个包如何改善工作流程
+- 💬 **反馈意见？** 欢迎提出建议和意见
+
+---
+
+## 🔧 代码贡献
+
+新代码贡献，请遵循此流程：
+
+1. **Fork**：在 GitHub 上 Fork 仓库（使用网页界面）
+2. **克隆**：克隆 Fork 的项目（`git clone https://github.com/yourname/repo-name.git`）
+3. **导航**：进入克隆的项目（`cd repo-name`）
+4. **分支**：创建功能分支（`git checkout -b feature/xxx`）
+5. **编码**：实现您的更改并编写全面的测试
+6. **测试**：（Golang 项目）确保测试通过（`go test ./...`）并遵循 Go 代码风格约定
+7. **文档**：面向用户的更改需要更新文档
+8. **暂存**：暂存更改（`git add .`）
+9. **提交**：提交更改（`git commit -m "Add feature xxx"`）确保向后兼容的代码
+10. **推送**：推送到分支（`git push origin feature/xxx`）
+11. **PR**：在 GitHub 上打开 Merge Request（在 GitHub 网页上）并提供详细描述
+
+请确保测试通过并包含相关的文档更新。
+
+---
+
+## 🌟 项目支持
+
+非常欢迎通过提交 Merge Request 和报告问题来贡献此项目。
+
+**项目支持：**
+
+- ⭐ **给予星标**如果项目对您有帮助
+- 🤝 **分享项目**给团队成员和（golang）编程朋友
+- 📝 **撰写博客**关于开发工具和工作流程 - 我们提供写作支持
+- 🌟 **加入生态** - 致力于支持开源和（golang）开发场景
+
+**祝你用这个包编程愉快！** 🎉🎉🎉
+
+<!-- TEMPLATE (ZH) END: STANDARD PROJECT FOOTER -->
+
+---
+
+## GitHub 标星点赞
+
+[![Stargazers](https://starchart.cc/yylego/kratos-ego.svg?variant=adaptive)](https://starchart.cc/yylego/kratos-ego)

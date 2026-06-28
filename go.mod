@@ -3,14 +3,14 @@ module github.com/yylego/kratos-ego
 go 1.25.0
 
 require (
-	github.com/go-kratos/kratos/v2 v2.9.2
+	github.com/go-kratos/kratos/v3 v3.0.0
 	github.com/stretchr/testify v1.11.1
 	github.com/yylego/egobatch v0.0.0
-	github.com/yylego/kratos-errors v0.0.0
+	github.com/yylego/kratos-errors v0.0.2
 	github.com/yylego/neatjson v0.0.0
 	github.com/yylego/zaplog v0.0.0
-	go.uber.org/zap v1.27.1
-	golang.org/x/sync v0.20.0
+	go.uber.org/zap v1.28.0
+	golang.org/x/sync v0.21.0
 	google.golang.org/protobuf v1.36.11
 )
 
@@ -26,8 +26,8 @@ require (
 	github.com/yylego/syntaxgo v0.0.0 // indirect
 	github.com/yylego/tern v0.0.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
-	golang.org/x/sys v0.42.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260311181403-84a4fc48630c // indirect
-	google.golang.org/grpc v1.79.2 // indirect
+	golang.org/x/sys v0.46.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260622175928-b703f567277d // indirect
+	google.golang.org/grpc v1.81.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )

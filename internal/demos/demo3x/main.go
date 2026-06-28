@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/go-kratos/kratos/v2/errors"
+	"github.com/go-kratos/kratos/v3/errors"
 	"github.com/yylego/kratos-ego/egokratos"
 	"github.com/yylego/kratos-ego/egokratos/erkgroup"
 	"github.com/yylego/kratos-errors/errorskratos/must/erkmust"

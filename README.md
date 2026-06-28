@@ -13,6 +13,14 @@ Built on [egobatch](https://github.com/yylego/egobatch) generic foundation.
 
 ---
 
+<!-- TEMPLATE (EN) BEGIN: LANGUAGE NAVIGATION -->
+
+## CHINESE README
+
+[中文说明](README.zh.md)
+
+<!-- TEMPLATE (EN) END: LANGUAGE NAVIGATION -->
+
 ## Features
 
 🎯 **Kratos Integration**: Specialized with `*errkratos.Erk` error type
@@ -88,7 +96,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/go-kratos/kratos/v2/errors"
+	"github.com/go-kratos/kratos/v3/errors"
 	"github.com/yylego/kratos-ego"
 	"github.com/yylego/kratos-ego/erkgroup"
 	"github.com/yylego/kratos-errors/must/erkmust"
@@ -161,6 +169,7 @@ func NewTaskBatch[A, R](args []A) *TaskBatch[A, R]
 ```
 
 Methods:
+
 - `SetGlide(bool)` - Configure execution mode
 - `SetWaCtx(func(error) *errkratos.Erk)` - Handle context errors
 - `EgoRun(ego, func)` - Run batch with errgroup
@@ -174,6 +183,7 @@ type Tasks[A, R] = egobatch.Tasks[A, R, *errkratos.Erk]
 ```
 
 Methods:
+
 - `OkTasks()` - Get success tasks
 - `WaTasks()` - Get failed tasks
 - `Flatten(func)` - Transform results
@@ -198,15 +208,73 @@ type TaskBatch[A, R] = egobatch.TaskBatch[A, R, *errkratos.Erk]
 ```
 
 This approach:
+
 - ✅ Reduces code duplication
 - ✅ Maintains type-safe operations
 - ✅ Provides Kratos-optimized API
 - ✅ Benefits from egobatch improvements
 
-## License
+<!-- TEMPLATE (EN) BEGIN: STANDARD PROJECT FOOTER -->
 
-MIT License. See [LICENSE](../LICENSE).
+## 📄 License
 
-## Contributing
+MIT License - see [LICENSE](LICENSE).
 
-Issues and pull requests welcome!
+---
+
+## 💬 Contact & Feedback
+
+Contributions are welcome! Report bugs, suggest features, and contribute code:
+
+- 🐛 **Mistake reports?** Open an issue on GitHub with reproduction steps
+- 💡 **Fresh ideas?** Create an issue to discuss
+- 📖 **Documentation confusing?** Report it so we can improve
+- 🚀 **Need new features?** Share the use cases to help us understand requirements
+- ⚡ **Performance issue?** Help us optimize through reporting slow operations
+- 🔧 **Configuration problem?** Ask questions about complex setups
+- 📢 **Follow project progress?** Watch the repo to get new releases and features
+- 🌟 **Success stories?** Share how this package improved the workflow
+- 💬 **Feedback?** We welcome suggestions and comments
+
+---
+
+## 🔧 Development
+
+New code contributions, follow this process:
+
+1. **Fork**: Fork the repo on GitHub (using the webpage UI).
+2. **Clone**: Clone the forked project (`git clone https://github.com/yourname/repo-name.git`).
+3. **Navigate**: Navigate to the cloned project (`cd repo-name`)
+4. **Branch**: Create a feature branch (`git checkout -b feature/xxx`).
+5. **Code**: Implement the changes with comprehensive tests
+6. **Testing**: (Golang project) Ensure tests pass (`go test ./...`) and follow Go code style conventions
+7. **Documentation**: Update documentation to support client-facing changes
+8. **Stage**: Stage changes (`git add .`)
+9. **Commit**: Commit changes (`git commit -m "Add feature xxx"`) ensuring backward compatible code
+10. **Push**: Push to the branch (`git push origin feature/xxx`).
+11. **PR**: Open a merge request on GitHub (on the GitHub webpage) with detailed description.
+
+Please ensure tests pass and include relevant documentation updates.
+
+---
+
+## 🌟 Support
+
+Welcome to contribute to this project via submitting merge requests and reporting issues.
+
+**Project Support:**
+
+- ⭐ **Give GitHub stars** if this project helps you
+- 🤝 **Share with teammates** and (golang) programming friends
+- 📝 **Write tech blogs** about development tools and workflows - we provide content writing support
+- 🌟 **Join the ecosystem** - committed to supporting open source and the (golang) development scene
+
+**Have Fun Coding with this package!** 🎉🎉🎉
+
+<!-- TEMPLATE (EN) END: STANDARD PROJECT FOOTER -->
+
+---
+
+## GitHub Stars
+
+[![Stargazers](https://starchart.cc/yylego/kratos-ego.svg?variant=adaptive)](https://starchart.cc/yylego/kratos-ego)
